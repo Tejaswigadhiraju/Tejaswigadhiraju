@@ -27,9 +27,9 @@
 
 | | |
 |---|---|
-| **Portfolio** | [YOUR-USERNAME.github.io](https://YOUR-USERNAME.github.io) |
+| **Portfolio** | [YOUR-USERNAME.github.io](https://Tejaswigadhiraju.github.io) |
 | **CV** | [Tejaswi_Gadhiraju_CV.pdf](cv/Tejaswi_Gadhiraju_CV.pdf) |
-| **NFHS-5 code** | [PASTE-YOUR-NFHS-REPO-LINK-HERE](https://github.com/YOUR-USERNAME/YOUR-NFHS-REPO) |
+| **NFHS-5 code** | [PASTE-YOUR-NFHS-REPO-LINK-HERE](https://github.com/Tejaswigadhiraju/tb-diabetes-nfhs5-india) |
 | **LinkedIn** | [dr-tejaswi-gadhiraju](https://www.linkedin.com/in/dr-tejaswi-gadhiraju-41b409303) |
 
 <details>
