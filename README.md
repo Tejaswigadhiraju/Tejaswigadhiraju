@@ -7,7 +7,7 @@
 
 ### A cross-section of my work 
 
-**The question I keep coming back to.** Which exposures, from tobacco and smoke to the conditions of work, were driving this disease years before anyone reached a clinic? What could have been prevented, how, and in whom: which people, which settings, at which point in life?
+**The questions I keep coming back to.** Which exposures, from tobacco and smoke to the conditions of work, were driving this disease years before anyone reached a clinic? What could have been prevented, how, and in whom: which people, which settings, at which point in life?
 
 **What is on my desk.** How diabetes and tobacco travel with tuberculosis across India, and what tobacco, smoke and occupational stress do to the cardiometabolic health of migrant construction workers in Hyderabad.
 
