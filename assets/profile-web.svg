@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" role="img" aria-label="Web connecting epidemiology to chronic disease, infectious disease, smoke and tobacco exposure, occupational stress, inequality, adolescents, real-world evidence and implementation">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f2e6"/><stop offset=".55" stop-color="#eddfc8"/><stop offset="1" stop-color="#e2cdb0"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c89b3c" stop-opacity=".30"/><stop offset="1" stop-color="#c89b3c" stop-opacity="0"/></radialGradient></defs>
+<rect width="1000" height="690" rx="24" fill="url(#bg)"/>
+<circle cx="500" cy="350" r="300" fill="url(#gl)"/>
+<g fill="none" stroke="#26201d" stroke-opacity=".07" stroke-width="1.4"><circle cx="500" cy="350" r="120"/><circle cx="500" cy="350" r="190"/><circle cx="500" cy="350" r="260"/><circle cx="500" cy="350" r="330"/></g>
+<text x="40" y="52" font-family="Georgia,'Times New Roman',serif" font-size="24" font-weight="700" fill="#26201d">How my work connects</text>
+<text x="40" y="76" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#6a5f58">chronic and infectious disease, linked by exposures, inequality and evidence</text>
+<path d="M500 120 Q581 212 726 196" fill="none" stroke="#b0552f" stroke-opacity="0.8" stroke-width="3.2"/>
+<path d="M274 196 Q419 212 500 120" fill="none" stroke="#8a6420" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M274 196 Q500 239 726 196" fill="none" stroke="#8a6420" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M180 350 Q385 267 500 120" fill="none" stroke="#5f7048" stroke-opacity="0.8" stroke-width="3.2"/>
+<text x="362" y="255" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-style="italic" font-weight="600" fill="#26201d" stroke="#efe3cf" stroke-width="5" paint-order="stroke">work and cardiometabolic health</text>
+<path d="M180 350 Q303 295 274 196" fill="none" stroke="#5f7048" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M820 350 Q615 267 500 120" fill="none" stroke="#c89b3c" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M820 350 Q697 295 726 196" fill="none" stroke="#c89b3c" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M726 504 Q581 323 500 120" fill="none" stroke="#26201d" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M726 504 Q663 350 726 196" fill="none" stroke="#26201d" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M500 580 Q419 488 274 504" fill="none" stroke="#3d5a60" stroke-opacity="0.8" stroke-width="3.2"/>
+<text x="418" y="548" text-anchor="start" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-style="italic" font-weight="600" fill="#26201d" stroke="#efe3cf" stroke-width="5" paint-order="stroke">school programmes</text>
+<path d="M500 580 Q615 433 820 350" fill="none" stroke="#3d5a60" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M274 504 Q534 405 820 350" fill="none" stroke="#8f5560" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M274 504 Q337 350 274 196" fill="none" stroke="#8f5560" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M500 580 Q385 433 180 350" fill="none" stroke="#3d5a60" stroke-opacity="0.3" stroke-width="1.6" stroke-dasharray="5 6"/>
+<circle cx="597" cy="110" r="4" fill="#b0552f"/>
+<text x="606" y="114" text-anchor="start" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Cardiometabolic risk</text>
+<circle cx="597" cy="134" r="4" fill="#b0552f"/>
+<text x="606" y="138" text-anchor="start" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">National survey data</text>
+<circle cx="797" cy="134" r="4" fill="#4f726b"/>
+<text x="806" y="138" text-anchor="start" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Tuberculosis and diabetes</text>
+<circle cx="761" cy="398" r="4" fill="#c89b3c"/>
+<text x="820" y="402" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Wealth gradient</text>
+<circle cx="751" cy="422" r="4" fill="#c89b3c"/>
+<text x="820" y="426" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Transgender adults</text>
+<circle cx="695" cy="552" r="4" fill="#26201d"/>
+<text x="704" y="556" text-anchor="start" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Pharmacoepidemiology</text>
+<circle cx="695" cy="576" r="4" fill="#26201d"/>
+<text x="704" y="580" text-anchor="start" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Claims and health records</text>
+<circle cx="414" cy="628" r="4" fill="#3d5a60"/>
+<text x="500" y="632" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">School injury programme</text>
+<circle cx="404" cy="652" r="4" fill="#3d5a60"/>
+<text x="500" y="656" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Programme design and M&amp;E</text>
+<circle cx="333" cy="552" r="4" fill="#8f5560"/>
+<text x="324" y="556" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">School children</text>
+<circle cx="333" cy="576" r="4" fill="#8f5560"/>
+<text x="324" y="580" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Dialogue and consent materials</text>
+<circle cx="77" cy="294" r="4" fill="#5f7048"/>
+<text x="180" y="298" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Migrant construction workers</text>
+<circle cx="124" cy="394" r="4" fill="#5f7048"/>
+<text x="180" y="398" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Quarry workers</text>
+<circle cx="114" cy="418" r="4" fill="#5f7048"/>
+<text x="180" y="422" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Noise and hearing</text>
+<circle cx="223" cy="146" r="4" fill="#8a6420"/>
+<text x="214" y="150" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Smoked and smokeless</text>
+<circle cx="223" cy="238" r="4" fill="#8a6420"/>
+<text x="214" y="242" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Secondhand smoke</text>
+<circle cx="223" cy="262" r="4" fill="#8a6420"/>
+<text x="214" y="266" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#26201d">Household and ambient air</text>
+<rect x="421" y="102" width="158" height="36" rx="18" fill="#b0552f" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="500" y="125" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#fff">Chronic disease</text>
+<rect x="634" y="178" width="183" height="36" rx="18" fill="#4f726b" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="726" y="201" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#fff">Infectious disease</text>
+<rect x="732" y="332" width="175" height="36" rx="18" fill="#c89b3c" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="820" y="355" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#26201d">Health inequality</text>
+<rect x="630" y="486" width="191" height="36" rx="18" fill="#26201d" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="726" y="509" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#fff">Real-world evidence</text>
+<rect x="363" y="562" width="274" height="36" rx="18" fill="#3d5a60" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="500" y="585" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#fff">Implementation and programmes</text>
+<rect x="186" y="486" width="175" height="36" rx="18" fill="#8f5560" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="274" y="509" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#fff">Adolescent health</text>
+<rect x="38" y="332" width="283" height="36" rx="18" fill="#5f7048" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="180" y="355" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#fff">Occupational stress and health</text>
+<rect x="144" y="178" width="260" height="36" rx="18" fill="#8a6420" stroke="#fbf8f2" stroke-width="2.5"/>
+<text x="274" y="201" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15.5" font-weight="700" fill="#fff">Smoke and tobacco exposure</text>
+<circle cx="500" cy="350" r="70" fill="#26201d"/><circle cx="500" cy="350" r="79" fill="none" stroke="#c89b3c" stroke-width="3"/>
+<text x="500" y="348" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" fill="#f4eee4">Epidemiology</text>
+<text x="500" y="370" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#e3bd62">who gets sick, and why</text></svg>
