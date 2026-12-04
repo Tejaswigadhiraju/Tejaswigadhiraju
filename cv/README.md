@@ -1,1 +1,1 @@
-CV 
+The detailed CV 
